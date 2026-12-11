@@ -1,0 +1,9 @@
+# Install with the CPU wheel index for llama-cpp-python:
+# python -m pip install -r chatbot/requirements.txt --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+torch
+transformers
+huggingface_hub
+numpy
+python-docx
+flask
+llama-cpp-python

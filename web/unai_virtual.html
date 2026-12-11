@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tentang Kami: Universitas Advent Indonesia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- top utility bar -->
+    <div class="topbar">
+        <div class="wrap">
+            <div class="topbar-left"><span>Akses cepat ▾</span><span>Bahasa Indonesia ▾</span></div>
+            <div class="topbar-right">
+                <a class="btn-daftar" href="#kontak">DAFTAR SEKARANG</a>
+                <a href="#kontak">E-BROCHURE</a>
+                <input class="search" type="search" placeholder="Cari…" aria-label="Cari">
+            </div>
+        </div>
+    </div>
+
+    <!-- header and main navigation -->
+    <header class="header">
+        <div class="wrap">
+            <a class="brand" href="#">
+                <img src="Image/OIP.jpg" alt="Logo Universitas Advent Indonesia">
+                <span><small>UNIVERSITAS</small><b>ADVENT INDONESIA</b></span>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">☰ Menu</button>
+            <nav class="nav" id="mainNav" aria-label="Menu utama">
+                <a href="#tentang">TENTANG</a>
+                <a href="#sejarah">SEJARAH</a>
+                <a href="#angka">DALAM ANGKA</a>
+                <a href="#peta">PETA</a>
+                <a href="#kontak">KONTAK</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- breadcrumb banner -->
+    <div class="banner">
+        <div class="wrap">Beranda / Tentang Kami</div>
+    </div>
+
+    <main>
+        <h1 class="visually-hidden">Universitas Advent Indonesia: informasi kampus dan Asisten Virtual</h1>
+
+        <!-- about section and youtube video -->
+        <section class="section about" id="tentang">
+            <div class="wrap two-col">
+                <div>
+                    <h2>Tentang Kami</h2>
+                    <p>Universitas Advent Indonesia adalah lembaga pendidikan tinggi yang berdiri untuk melayani
+                        masyarakat melalui pengajaran, penelitian, dan pengabdian. Kami memiliki 6 fakultas dan 16
+                        program studi, ditambah 2 program pascasarjana, yang seluruhnya telah terakreditasi.</p>
+                    <a class="btn" href="#fakultas">FAKULTAS &amp; PROGRAM STUDI KAMI</a>
+                </div>
+                <div>
+                    <!-- youtube video id used by script.js iframe player and fallback thumbnail -->
+                    <div class="video-embed" id="videoBox" data-id="g2rkUgrgJ8M"></div>
+                    <a class="yt-link" href="https://www.youtube.com/watch?v=g2rkUgrgJ8M" target="_blank"
+                        rel="noopener">▶ Tonton di YouTube</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- sidebar structure and university history -->
+        <section class="section" id="sejarah">
+            <div class="wrap lower-grid">
+                <div class="side">
+                    <div class="group" data-open="true">
+                        <button type="button" aria-expanded="true">Struktur UNAI <span class="chev">⌄</span></button>
+                        <ul>
+                            <li>Yayasan</li>
+                            <li>Rektorat</li>
+                            <li>Biro Administrasi Akademik</li>
+                            <li>Biro Administrasi Umum dan Keuangan</li>
+                            <li>Fakultas dan Program Pascasarjana</li>
+                            <li>Lembaga dan UPT</li>
+                        </ul>
+                    </div>
+                    <div class="group" data-open="true">
+                        <button type="button" aria-expanded="true">Tentang UNAI <span class="chev">⌄</span></button>
+                        <ul>
+                            <li>Sambutan Rektor</li>
+                            <li>Falsafah Pendidikan</li>
+                            <li>Visi Misi</li>
+                            <li>Tujuan</li>
+                        </ul>
+                    </div>
+                    <div class="group" data-open="true">
+                        <button type="button" aria-expanded="true">Sejarah <span class="chev">⌄</span></button>
+                        <ul>
+                            <li>Dies Natalis ke-70</li>
+                            <li>Dies Natalis ke-75</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="history">
+                    <h2>Sejarah UNAI</h2>
+                    <img class="photo" src="Image/sejarah.png"
+                        alt="Papan nama Institut Theologia dan Keguruan Advent, Tjisarua-Bandung, foto lama kampus">
+                    <p>Universitas Advent Indonesia (UNAI) berasal dari suatu sekolah pendidikan yang didirikan di
+                        Cimindi pada tahun 1929 bernama Opleiding School der Advent Zending, suatu sekolah untuk
+                        pendidikan penginjil-penginjil Gereja Masehi Advent Hari Ketujuh. Dalam perkembangannya, lokasi
+                        sekolah tersebut dipindahkan ke Gadobangkong, Cimahi, pada tahun 1938. Namun dampak Perang Dunia
+                        Kedua yang terasa sampai ke Indonesia memaksa sekolah ditutup pada tahun 1942.</p>
+                    <p>Setelah Perang Dunia Kedua berakhir, sekolah tersebut dibuka kembali pada tahun 1948 dengan nama
+                        baru, Indonesia Union Seminary (disingkat IUS). Program pendidikannya ditambah dengan program
+                        pendidikan guru. Satu tahun kemudian, yaitu pada tanggal 19 Agustus 1949, program pendidikannya
+                        ditingkatkan menjadi Program Pendidikan Tinggi atau Junior College, yaitu program pendidikan dua
+                        tahun di atas SLTA. Kemudian pada tahun 1962 program dua tahun (Junior College) ditingkatkan
+                        menjadi program Sarjana Muda (BA) tiga tahun yang meliputi jurusan-jurusan Kependetaan, Keguruan
+                        dan Administrasi Bisnis (Business Administration).
+                        <a class="more" href="#sejarah">Baca Selengkapnya</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- campus statistics -->
+        <section class="section" id="angka">
+            <div class="wrap two-col">
+                <div>
+                    <h2>Universitas Advent Indonesia Dalam Angka</h2>
+                    <p>Universitas Advent Indonesia memiliki enam fakultas, yaitu Fakultas Filsafat, Fakultas Keguruan
+                        &amp; Ilmu Pendidikan, Fakultas Ekonomi, Fakultas Keperawatan, Fakultas Matematika dan Ilmu
+                        Pengetahuan Alam, Fakultas Teknologi Informasi. Selain itu sekarang telah dibuka 2 program Pasca
+                        Sarjana.</p>
+                </div>
+                <img class="big-logo" src="Image/OIP.jpg" alt="Logo UNAI">
+            </div>
+            <div class="wrap figures">
+                <div class="fig-grid">
+                    <div><strong>6</strong><span>Fakultas</span></div>
+                    <div><strong>16</strong><span>Program Studi</span></div>
+                    <div><strong>40</strong><span>Organisasi Kampus</span></div>
+                    <div><strong>21.534</strong><span>Tamatan</span></div>
+                    <div><strong>99</strong><span>Dosen</span></div>
+                    <div><strong>3</strong><span>Profesor</span></div>
+                </div>
+                <div class="fig-circle"><strong>1472</strong><span>Total Mahasiswa</span></div>
+            </div>
+        </section>
+
+        <!-- campus map -->
+        <section class="section peta" id="peta">
+            <div class="wrap">
+                <h2>Peta Kampus UNAI</h2>
+                <iframe class="map" title="Peta Universitas Advent Indonesia" loading="lazy"
+                    src="https://www.google.com/maps?q=Universitas+Advent+Indonesia+Bandung&amp;output=embed"></iframe>
+            </div>
+        </section>
+    </main>
+
+    <!-- footer -->
+    <footer class="footer" id="kontak">
+        <img class="f-mark" src="Image/logo-putih.png" alt="">
+        <div class="wrap footer-grid">
+            <div class="f-about">
+                <!-- inline base64 white footer logo so it renders even without an external logo file -->
+                <a class="f-brand" href="#"><img
+                        src="data:image/png;base64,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"
+                        alt="Universitas Advent Indonesia"></a>
+                <p class="f-addr">Jl. Kolonel Masturi No.288, Kabupaten Bandung Barat, Jawa Barat, Indonesia 40559</p>
+                <div class="f-contact">
+                    <b>Hubungi Kami</b>
+                    <p><svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M3 5h18v14H3zM3 6l9 7 9-7" fill="none" stroke="currentColor" stroke-width="2" />
+                        </svg> publicrelations@unai.edu</p>
+                    <p><svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M6 3l3 1 1 4-2 1.500c1 2 2.500 3.500 4.500 4.500L14 12l4 1 1 3-2 3C9 19 5 15 5 6z"
+                                fill="currentColor" />
+                        </svg> (+62) 811-2311-949</p>
+                </div>
+
+            </div>
+
+            <div>
+                <h3>AKSES CEPAT</h3>
+                <div class="f-links two">
+                    <a href="#">Penerimaan Mahasiswa Baru</a><a href="#">UNAI Alumni</a>
+                    <a href="#">Agenda Universitas</a><a href="#">UNAI News</a>
+                    <a href="#">Modul Orang Tua</a><a href="#">UNAI Jurnal</a>
+                    <a href="#">Modul Mahasiswa</a><a href="#">UNAI Library</a>
+                    <a href="#">Modul Dosen</a><a href="#">UNAI Virtual Tour</a>
+                </div>
+                <div class="social">
+                    <h3>IKUTI KAMI:</h3>
+                    <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path fill="currentColor"
+                                d="M14 8h3V4h-3c-2.800 0-5 2.200-5 5v2H6v4h3v7h4v-7h3l1-4h-4V9c0-.6.4-1 1-1z" />
+                        </svg></a>
+                    <a href="#" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path fill="currentColor"
+                                d="M18.200 3h3.100l-6.800 7.800L22.500 21h-6.200l-4.900-6.400L5.800 21H2.700l7.300-8.300L2.300 3h6.400l4.400 5.800L18.200 3zm-1.100 16.200h1.700L7.700 4.700H5.900l11.200 14.500z" />
+                        </svg></a>
+                    <a href="https://www.youtube.com/channel/UChBUjxROX48_BVLF4Y0h8ng" target="_blank" rel="noopener"
+                        aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path fill="currentColor"
+                                d="M23 7.200a3 3 0 0 0-2.100-2.100C19 4.600 12 4.600 12 4.600s-7 0-8.900.5A3 3 0 0 0 1 7.200C.5 9.100.5 12 .5 12s0 2.900.5 4.800a3 3 0 0 0 2.100 2.100c1.900.5 8.900.5 8.900.5s7 0 8.900-.5a3 3 0 0 0 2.100-2.100c.5-1.900.5-4.800.5-4.800s0-2.900-.5-4.800zM9.700 15.600V8.400l6.200 3.600-6.200 3.600z" />
+                        </svg></a>
+                    <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor"
+                                stroke-width="2" />
+                            <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2" />
+                            <circle cx="17.500" cy="6.500" r="1.200" fill="currentColor" />
+                        </svg></a>
+                    <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path fill="currentColor"
+                                d="M16.600 3c.3 2.400 1.700 3.800 4 4v3.200c-1.400.1-2.700-.3-4-1.100v6.100c0 3.900-3.200 6.300-6.500 5.700-2.800-.5-4.700-3.100-4.200-5.900.5-3 3.300-4.800 6.200-4.300v3.300c-1.500-.5-3 .5-3 2 0 1.600 1.500 2.600 2.900 2.100.8-.3 1.300-1 1.300-2V3h3.300z" />
+                        </svg></a>
+                </div>
+            </div>
+
+            <div>
+                <h3>FAKULTAS</h3>
+                <div class="f-links">
+                    <a href="#">Fakultas Filsafat</a><a href="#">Fakultas Keguruan dan Ilmu Pendidikan</a><a
+                        href="#">Fakultas Ekonomi</a>
+                    <a href="#">Fakultas Ilmu Keperawatan</a><a href="#">Fakultas Matematika dan Ilmu Pengetahuan
+                        Alam</a><a href="#">Fakultas Teknologi Informasi</a>
+                </div>
+                <h3 class="sp">PASCASARJANA</h3>
+                <div class="f-links">
+                    <a href="#">Program Magister Filsafat</a><a href="#">Program Magister Manajemen</a><a
+                        href="#">Program Magister Keperawatan</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="copy-bar">
+            <div class="wrap">
+                <span>© HakCipta 2026 Universitas Advent Indonesia<br>Lembaga pendidikan tinggi Gereja Masehi Advent
+                    Hari Ketujuh.</span>
+                <span class="legal"><a href="#">Privasi</a> | <a href="#">Hak Cipta</a> | <a href="#">Merek Dagang</a> |
+                    <a href="#">Kontak</a></span>
+            </div>
+        </div>
+    </footer>
+
+    <a class="float-chat" href="#kontak" aria-label="Hubungi Kami"><span class="fc-icon"><svg viewBox="0 0 24 24"
+                aria-hidden="true">
+                <path fill="#fff"
+                    d="M12 3C6.500 3 2 6.500 2 11c0 2.300 1.200 4.300 3.100 5.800L4 21l4.200-2c1.200.4 2.500.6 3.800.6 5.500 0 10-3.500 10-8S17.500 3 12 3z" />
+            </svg></span><span class="fc-label">Hubungi Kami</span></a>
+    <!-- floating virtual assistant widget -->
+    <button class="ai-launcher" id="aiOpen" type="button" aria-expanded="false" aria-controls="aiBox">
+        <span class="ai-dot">AI</span><span class="ai-label">Chatbot</span>
+    </button>
+
+    <section class="ai-box" id="aiBox" aria-label="Asisten Virtual" hidden>
+        <header class="ai-head">
+            <span class="ai-dot">AI</span>
+            <strong>Chatbot</strong>
+            <button type="button" id="aiClose" aria-label="Tutup Asisten Virtual">✕</button>
+        </header>
+        <div class="ai-body" id="aiBody" role="log" aria-live="polite" aria-relevant="additions">
+            <!-- suggestion chips are injected by script.js inside the scroll area so they do not shrink message height -->
+            <div class="ai-suggest" id="aiSuggest" hidden></div>
+        </div>
+
+        <div class="ai-status" id="aiStatus" role="status" aria-live="polite" data-state="loading">
+            <span class="ai-status-dot" aria-hidden="true"></span>
+            <span id="aiStatusText">Menghubungkan ke server...</span>
+        </div>
+
+        <form class="ai-input" id="aiForm" autocomplete="off">
+            <input type="text" id="aiText" placeholder="Tanyakan seputar UNAI..." aria-label="Tulis pertanyaan"
+                maxlength="500">
+            <button type="button" class="ai-ic" id="aiMic" aria-label="Tanya dengan suara"
+                aria-pressed="false" title="Tanya dengan suara"><svg viewBox="0 0 24 24"
+                    aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <rect x="9" y="3" width="6" height="11" rx="3" />
+                    <path d="M5 11a7 7 0 0 0 14 0M12 18v3" />
+                </svg></button>
+            <button type="submit" class="ai-ic" id="aiSend" aria-label="Kirim pertanyaan"><svg viewBox="0 0 24 24"
+                    aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M4 12l16-8-6 16-2.5-6.5L4 12z" />
+                </svg></button>
+        </form>
+    </section>
+
+    <a class="to-top" href="#" aria-label="Kembali ke atas"><svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 15l7-7 7 7" fill="none" stroke="#fff" stroke-width="3" />
+        </svg></a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
