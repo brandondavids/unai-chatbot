@@ -308,4 +308,3 @@ Note: Rector and Vice Rector names are maintained in `UNIVERSITY_LEADERS` and `L
 ## Full Documentation
 
 - [DOCUMENTATION.md](DOCUMENTATION.md): full technical specification covering every module, data structure, retrieval rule, prompt, validator check, API contract, and configuration option.
-- [GUIDE.md](GUIDE.md): practical Indonesian walkthrough guide with code excerpts and data editing instructions.
